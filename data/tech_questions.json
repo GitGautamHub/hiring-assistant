@@ -1,0 +1,101 @@
+[
+  {
+    "tech": "Python",
+    "questions": [
+      "Explain the difference between a list and a tuple in Python.",
+      "What is a decorator in Python? Provide an example.",
+      "How is memory managed in Python?",
+      "What is a generator and why would you use it?",
+      "What are `*args` and `**kwargs`? Explain with an example.",
+      "Explain Python's GIL (Global Interpreter Lock).",
+      "What is a context manager and how do you implement one?",
+      "What are metaclasses in Python?",
+      "Explain the difference between `__init__` and `__new__` methods.",
+      "How do you handle exceptions in Python? Explain `try`, `except`, `else`, and `finally`."
+    ]
+  },
+  {
+    "tech": "Django",
+    "questions": [
+      "Explain the MVT (Model-View-Template) architecture in Django.",
+      "What is the purpose of `manage.py` in a Django project?",
+      "How do you handle forms in Django?",
+      "What are Django migrations and why are they used?",
+      "Explain the purpose of the `settings.py` file.",
+      "How do you configure a database in a Django project?",
+      "What is an ORM (Object-Relational Mapper) and how does Django's ORM work?",
+      "Explain the difference between `render` and `redirect` in Django.",
+      "How do you secure a REST API in Django?",
+      "What is Django's admin site, and how can you customize it?"
+    ]
+  },
+  {
+    "tech": "MongoDB",
+    "questions": [
+      "Explain the difference between SQL and NoSQL databases.",
+      "What is an index in MongoDB and how does it help improve performance?",
+      "What is the purpose of `_id` field in MongoDB?",
+      "How do you perform a join-like operation in MongoDB?",
+      "What is sharding in MongoDB and why is it used?",
+      "Explain the difference between `find()` and `findOne()` methods.",
+      "What are replica sets in MongoDB and what is their purpose?",
+      "How do you handle transactions in MongoDB?",
+      "What is MongoDB aggregation framework?",
+      "Explain the concept of a document in MongoDB."
+    ]
+  },
+  {
+    "tech": "FastAPI",
+    "questions": [
+      "Explain the key benefits of using FastAPI over other frameworks like Flask.",
+      "What are Path, Query, and Body parameters in FastAPI?",
+      "How do you handle authentication and authorization in FastAPI?",
+      "What is Pydantic, and how does FastAPI use it for data validation?",
+      "How do you handle file uploads in FastAPI?",
+      "Explain dependency injection in FastAPI with an example.",
+      "What are background tasks, and when would you use them in FastAPI?",
+      "How do you handle asynchronous code in FastAPI?"
+    ]
+  },
+  {
+    "tech": "Machine Learning",
+    "questions": [
+      "Explain the difference between supervised and unsupervised learning.",
+      "What is the bias-variance tradeoff?",
+      "How do you handle imbalanced datasets?",
+      "Explain the steps of a typical machine learning project workflow.",
+      "What is a confusion matrix, and what metrics can you derive from it?",
+      "What are the assumptions of a linear regression model?",
+      "Explain what cross-validation is and why it is important.",
+      "How do you handle missing values in a dataset?",
+      "What is feature engineering, and why is it important?",
+      "Explain the difference between L1 and L2 regularization."
+    ]
+  },
+  {
+    "tech": "SQL",
+    "questions": [
+      "Explain the difference between `JOIN` and `UNION`.",
+      "What is a primary key? What is a foreign key?",
+      "Explain the difference between `DELETE`, `TRUNCATE`, and `DROP`.",
+      "What is an index, and how does it improve database performance?",
+      "Explain the concept of normalization and its different forms (1NF, 2NF, 3NF).",
+      "What is a subquery, and when would you use one?",
+      "How do you handle transactions in SQL?",
+      "What is a view in SQL?"
+    ]
+  },
+  {
+    "tech": "Git",
+    "questions": [
+      "What is Git, and why is it important?",
+      "Explain the difference between `git pull` and `git fetch`.",
+      "What is the purpose of a `.gitignore` file?",
+      "Explain the difference between `git merge` and `git rebase`.",
+      "How do you revert a commit that has already been pushed?",
+      "What is the 'HEAD' in Git?",
+      "How do you create a new branch in Git?",
+      "What is a 'detached HEAD' state?"
+    ]
+  }
+]
